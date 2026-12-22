@@ -1,1 +1,2 @@
+index.html
 <iframe src="https://gamedistribution.com" allowfullscreen></iframe>
