@@ -1,1 +1,1 @@
-# Juicy Thinkers are smart thinker
+#             The Juicer the Better 
